@@ -5,7 +5,8 @@
 ### Lotus
 
 * [Room Reservation](https://github.com/sidonath/room-reservation)
-* [Lotus Blog](https://github.com/joneslee85/lotus-blog)
+* [Todo list](https://github.com/pkurek/todo)
+* [Blog](https://github.com/joneslee85/lotus-blog)
 
 ### Lotus::Model
 

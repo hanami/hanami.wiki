@@ -8,6 +8,7 @@
 * [Todo list](https://github.com/pkurek/todo)
 * [Blog](https://github.com/joneslee85/lotus-blog)
 * [GoSpotify](https://github.com/krasnoukhov/gospotify)
+* [Reeder](https://github.com/jodosha/reeder)
 
 ### Lotus::Model
 

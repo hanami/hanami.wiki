@@ -13,3 +13,7 @@
 ### Lotus::Model
 
 * [Spree PORO](https://github.com/radar/spree_poro)
+
+## Resources
+
+* Presentation slides with an introduction to Lotus: http://lotus.lasseebert.dk

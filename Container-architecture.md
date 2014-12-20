@@ -1,6 +1,4 @@
-# _Container_ architecture
-
-This is the default architecture.
+**This is the default Lotus architecture.**
 When your are to start a new project use it.
 
 The core of this architecture lives in `lib/`, where developers should build features **independently from the delivery mechanism**.

@@ -10,6 +10,7 @@
 * [GoSpotify](https://github.com/krasnoukhov/gospotify)
 * [Reeder](https://github.com/jodosha/reeder)
 * [Lotus application example] (https://github.com/gammons/sample_lotus_app)
+* [Octodmin] (https://github.com/krasnoukhov/octodmin)
 
 ### Lotus::Model
 

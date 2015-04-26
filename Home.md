@@ -20,3 +20,4 @@
 * Presentation slides with an introduction to Lotus: http://lotus.lasseebert.dk
 * Creating Web Application With Ruby Lotus: http://kimh.github.io/blog/en/lotus/creating-web-application-with-ruby-lotus/
 * How to Add Basic Authentication Into Lotus App: http://ruby-journal.com/lotusrb/how-to-add-basic-authentication-into-lotus-app/
+* Up and running with Lotus: http://arjanvandergaag.nl/blog/up-and-running-with-lotus.html

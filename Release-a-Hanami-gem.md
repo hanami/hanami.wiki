@@ -2,7 +2,7 @@ This is the procedure that describes how to release a single Hanami gem.
 
 **For this example, we pretend to release the version `1.2.3` of `hanami-utils`.**
 
-1. `bundle update && ./script/ci` (or `bundle exec rake`)
+1. `git pull origin master && bundle update && ./script/ci` (or `bundle exec rake`)
 2. Update the version in `lib/hanami/utils/version.rb`
 3. Replace x.x.x with 1.2.3 in api docs at the `@since` tag
 4. Update `CHANGELOG.md`

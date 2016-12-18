@@ -11,6 +11,6 @@ This is the procedure that describes how to release a single Hanami gem.
 7. `git push origin master`
 8. `git checkout 1.2.x && git merge --no-ff master`
 9. `git push origin 1.2.x`
-10. Wait for the builds on master / 1.2.x
+10. Wait for the Travis CI builds for `master` and `1.2.x` branches
 11. From 1.2.x branch: `bundle exec rake release`
 12. Close the milestone on GitHub

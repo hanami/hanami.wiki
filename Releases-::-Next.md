@@ -7,4 +7,5 @@
 * [Anton Davydov](https://github.com/davydovanton)
 * [Ksenia Zalesnaya](https://github.com/ksenia-zalesnaya)
 * [Marion Duprey](https://github.com/TiteiKo)
+* [Thorbjørn Hermansen](https://github.com/thhermansen)
 * [Leonardo Saraiva](https://github.com/vyper)

@@ -1,6 +1,6 @@
 ## Date
 
-Dec 20, 2016
+Dec 19, 2016
 
 ## Gems
 
@@ -20,3 +20,4 @@ Dec 20, 2016
 * [Marion Duprey](https://github.com/TiteiKo)
 * [Thorbjørn Hermansen](https://github.com/thhermansen)
 * [Marion Schleifer](https://github.com/marionschleifer)
+* [Juha](https://github.com/Newman101)

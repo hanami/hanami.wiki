@@ -1,3 +1,14 @@
+## Date
+
+Dec 20, 2016
+
+## Gems
+
+* `hanami` `0.9.2`
+* `hanami-utils` `0.9.2`
+* `hanami-controller` `0.8.1`
+* `hanami-helpers` `0.5.1`
+
 ## Contributors
 
 * [Paweł Świątkowski](https://github.com/katafrakt)
@@ -8,4 +19,4 @@
 * [Ksenia Zalesnaya](https://github.com/ksenia-zalesnaya)
 * [Marion Duprey](https://github.com/TiteiKo)
 * [Thorbjørn Hermansen](https://github.com/thhermansen)
-* [Leonardo Saraiva](https://github.com/vyper)
+* [Marion Schleifer](https://github.com/marionschleifer)

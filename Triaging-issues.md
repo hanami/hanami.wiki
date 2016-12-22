@@ -1,6 +1,8 @@
 While managing issues and pull reqs, remember one golden rule: **ABC (Always Be Closing)**.
 **Our role is to solve issues or help people to solve them.**
 
+**Please remember to [apply labels](/wiki/Issues-labels) to tickets**
+
 If it's an issue: **triage**.
 
 If it looks like a bug: **verify**.

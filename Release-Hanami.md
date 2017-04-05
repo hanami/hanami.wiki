@@ -15,12 +15,12 @@ This is the procedure that describes how to release Hanami.
 
 1. `hanami-utils`
 1. `hanami-validations`
-1. `hanami-helpers`
-1. `hanami-assets`
-1. `hanami-mailer`
 1. `hanami-router`
 1. `hanami-controller`
 1. `hanami-view`
+1. `hanami-helpers`
+1. `hanami-mailer`
+1. `hanami-assets`
 1. `hanami-model`
 1. `hanami`
 

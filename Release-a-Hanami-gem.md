@@ -7,7 +7,7 @@ This is the procedure that describes how to release a single Hanami gem.
 1. Replace `@since x.x.x` with `@since 1.2.3` in API docs of the entire code base
 1. Update `CHANGELOG.md`
 1. Write down in a separated file all the contributors, as we want to acknowledge them in the announcement
-1. Run `yardoc` and fix the potential problems
+1. Run `yardoc` and fix the potential problems (`bundle exec yardoc --no-cache --no-save --protected --private --no-api private --markup markdown lib`)
 1. Commit "Prepare for v1.2.3"
 1. `git push origin master`
 1. `git checkout 1.2.x && git merge --no-ff master`

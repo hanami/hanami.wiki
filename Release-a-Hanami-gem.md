@@ -15,5 +15,6 @@ This is the procedure that describes how to release a single Hanami gem.
 1. `git checkout 1.2.x && git merge --no-ff master`
 1. `git push origin 1.2.x`
 1. Wait for the CI builds for `master` and `1.2.x` branches, ensure both builds pass
-1. From 1.2.x branch: `bundle exec rake release`
+1. If you have permission to make a release on rubygems.org (Note: this is different from GitHub team permissions. You can check by logging into rubygems.org.), then, from the 1.2.x branch, run `bundle exec rake release`. _If you do not have permission, please ask someone who does to release it on your behalf (and do not run the command yourself)._
 1. Close the milestone on GitHub
+

@@ -6,9 +6,9 @@ This is the procedure that describes how to release a single Hanami gem.
 1. Update the version in `lib/hanami/utils/version.rb`
 1. Replace `@since x.x.x` with `@since 1.2.3` in API docs of the entire code base
 1. Run `/script/ci` (or `bundle exec rake`) again and fix any tests that may have broken from updating the version.
-1. Run `bundle exec rubocop` to ensure we're adhering to style guides (and fix any violations)
+1. Run `bundle exec rubocop` to ensure we're adhering to style guides (fix & commit any violations)
 1. Update `CHANGELOG.md`
-1. Write down all the contributors in a separate file, as we want to acknowledge them in the blog post announcement
+1. Write down all the contributors in a separate file, as we want to acknowledge them in the blog post announcing the gem release
 1. Run `yardoc` and fix the potential problems (`bundle exec yardoc --no-cache --no-save --protected --private --no-api private --markup markdown lib`)
 1. Commit "Prepare for v1.2.3"
 1. `git push origin master`
